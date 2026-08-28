@@ -1573,5 +1573,15 @@
     "Netname": "DBSBANKTW-NET",
     "Org": "星展（台灣）商業銀行股份有限公司",
     "IssueDate": "2025-07-08"
+  },
+  "AS152885": {
+    "Netname": "LEYUN-NET",
+    "Org": "樂云數位有限公司",
+    "IssueDate": "2026-08-28"
+  },
+  "AS154863": {
+    "Netname": "LEYUN-NET",
+    "Org": "樂云數位有限公司",
+    "IssueDate": "2026-08-28"
   }
 }
