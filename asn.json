@@ -1369,6 +1369,16 @@
     "Org": "是方電訊股份有限公司",
     "IssueDate": "2019-09-26"
   },
+  "AS136570": {
+    "Netname": "CHANGSHEN-NET",
+    "Org": "淐盛有限公司",
+    "IssueDate": "2026-09-04"
+  },
+  "AS140700": {
+    "Netname": "COLIN-NET",
+    "Org": "柯銳室內裝修設計有限公司",
+    "IssueDate": "2026-09-04"
+  },
   "AS150754": {
     "Netname": "WDKING-NET",
     "Org": "無敵王科技股份有限公司",
@@ -1473,6 +1483,16 @@
     "Netname": "LONGDETECH-NET",
     "Org": "龍德醒水科技有限公司",
     "IssueDate": "2026-04-28"
+  },
+  "AS151631": {
+    "Netname": "CROWN-NET",
+    "Org": "冠富行銷有限公司",
+    "IssueDate": "2026-09-04"
+  },
+  "AS151959": {
+    "Netname": "FANTASIA-NET",
+    "Org": "梵達亞數位行銷有限公司",
+    "IssueDate": "2026-09-04"
   },
   "AS152609": {
     "Netname": "YUFENG-NET",
@@ -1579,9 +1599,39 @@
     "Org": "樂云數位有限公司",
     "IssueDate": "2026-08-28"
   },
+  "AS154030": {
+    "Netname": "HUANGDEXIA-NET",
+    "Org": "皇德祥有限公司",
+    "IssueDate": "2026-09-04"
+  },
   "AS154863": {
     "Netname": "LEYUN-NET",
     "Org": "樂云數位有限公司",
     "IssueDate": "2026-08-28"
+  },
+  "AS154878": {
+    "Netname": "HUSHENGXIN-NET",
+    "Org": "互生鑫有限公司",
+    "IssueDate": "2026-09-04"
+  },
+  "AS154879": {
+    "Netname": "JCA-NET",
+    "Org": "傑卡數位有限公司",
+    "IssueDate": "2026-09-04"
+  },
+  "AS154880": {
+    "Netname": "KAIWEI-NET",
+    "Org": "凱威廣告整合行銷有限公司",
+    "IssueDate": "2026-09-04"
+  },
+  "AS154881": {
+    "Netname": "LIANGCAI-NET",
+    "Org": "亮綵有限公司",
+    "IssueDate": "2026-09-04"
+  },
+  "AS154882": {
+    "Netname": "LINGCAI-NET",
+    "Org": "齡采國際有限公司",
+    "IssueDate": "2026-09-04"
   }
 }
