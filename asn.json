@@ -1379,6 +1379,11 @@
     "Org": "柯銳室內裝修設計有限公司",
     "IssueDate": "2026-09-04"
   },
+  "AS150160": {
+    "Netname": "RENREN-NET",
+    "Org": "仁人有限公司",
+    "IssueDate": "2026-09-07"
+  },
   "AS150754": {
     "Netname": "WDKING-NET",
     "Org": "無敵王科技股份有限公司",
@@ -1633,5 +1638,15 @@
     "Netname": "LINGCAI-NET",
     "Org": "齡采國際有限公司",
     "IssueDate": "2026-09-04"
+  },
+  "AS154883": {
+    "Netname": "XINANG-NET",
+    "Org": "鑫昂室內裝修有限公司",
+    "IssueDate": "2026-09-07"
+  },
+  "AS154885": {
+    "Netname": "XINAN-NET",
+    "Org": "囍南國際貿易有限公司",
+    "IssueDate": "2026-09-07"
   }
 }
